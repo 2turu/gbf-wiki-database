@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Local exports / secrets
+data/
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
